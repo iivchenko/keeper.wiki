@@ -2,5 +2,5 @@
 
 Welcome to **Keeper**
 
-* [Keeper architecture](keeper-architecture.md)
+* [Keeper architecture](keeper-architecture)
 * [Objective Microservice Architecture](objective-microservice-architecture)
