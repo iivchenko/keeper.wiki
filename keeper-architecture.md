@@ -1,4 +1,4 @@
-Welcome to the keeper wiki!
+# Keeper architecture
 
 
 ![Keeper architecture](images/keeper.png)
